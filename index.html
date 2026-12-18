@@ -127,28 +127,20 @@ button{
     <div id="error"></div>
 
     <!-- Certificate container -->
+<!-- Certificate container -->
     <div id="certificateBox">
-
-    <h2>Certificate Verified ✅</h2>
-
-    <!-- Preview image -->
-    <img src="ANNIE DEATH.png" alt="Certificate Preview">
-
-    <br><br>
-
-    <!-- Download PDF -->
-    <a class="downloadBtn" href="ANNIE DEATH.pdf" download>
-        ⬇ Download PDF
-    </a>
-
-    <br><br>
-
-    <!-- Back button -->
-    <a href="#" onclick="hideCertificate(); return false;">
-        ⬅ Back
-    </a>
+        <h2>Certificate Verified ✅</h2>
+        <!-- Preview image -->
+        <img src="Screenshot 2026-12-18 215406.png" alt="ANNIE DEATH.png">
+        <br>
+        <!-- Smart download button -->
+        <a class="downloadBtn" href="ANNIE DEATH.pdf" download="ANNIE DEATH.pdf" ><button>⬇ Download PDF </button></a>
+        <br>
+        <a href="ANNIE DEATH.pdf" onclick="hideCertificate()">⬅ Back</a>
+    </div>
 
 </div>
+
 
 <script>
 function verify() {
